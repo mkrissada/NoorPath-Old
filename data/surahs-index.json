@@ -8,7 +8,12 @@
     "revelationType": "Meccan",
     "ayahCount": 7,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 1,
+    "endPage": 1,
+    "juzList": [
+      1
+    ]
   },
   {
     "number": 2,
@@ -19,7 +24,14 @@
     "revelationType": "Medinan",
     "ayahCount": 286,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 2
+    "sheikhTrackCount": 2,
+    "startPage": 2,
+    "endPage": 49,
+    "juzList": [
+      1,
+      2,
+      3
+    ]
   },
   {
     "number": 3,
@@ -30,7 +42,13 @@
     "revelationType": "Medinan",
     "ayahCount": 200,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 50,
+    "endPage": 76,
+    "juzList": [
+      3,
+      4
+    ]
   },
   {
     "number": 4,
@@ -41,7 +59,14 @@
     "revelationType": "Medinan",
     "ayahCount": 176,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 77,
+    "endPage": 106,
+    "juzList": [
+      4,
+      5,
+      6
+    ]
   },
   {
     "number": 5,
@@ -52,7 +77,13 @@
     "revelationType": "Medinan",
     "ayahCount": 120,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 106,
+    "endPage": 127,
+    "juzList": [
+      6,
+      7
+    ]
   },
   {
     "number": 6,
@@ -63,7 +94,13 @@
     "revelationType": "Meccan",
     "ayahCount": 165,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 128,
+    "endPage": 150,
+    "juzList": [
+      7,
+      8
+    ]
   },
   {
     "number": 7,
@@ -74,7 +111,13 @@
     "revelationType": "Meccan",
     "ayahCount": 206,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 151,
+    "endPage": 176,
+    "juzList": [
+      8,
+      9
+    ]
   },
   {
     "number": 8,
@@ -85,7 +128,13 @@
     "revelationType": "Medinan",
     "ayahCount": 75,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 177,
+    "endPage": 186,
+    "juzList": [
+      9,
+      10
+    ]
   },
   {
     "number": 9,
@@ -96,7 +145,13 @@
     "revelationType": "Medinan",
     "ayahCount": 129,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 187,
+    "endPage": 207,
+    "juzList": [
+      10,
+      11
+    ]
   },
   {
     "number": 10,
@@ -107,7 +162,12 @@
     "revelationType": "Meccan",
     "ayahCount": 109,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 208,
+    "endPage": 221,
+    "juzList": [
+      11
+    ]
   },
   {
     "number": 11,
@@ -118,7 +178,13 @@
     "revelationType": "Meccan",
     "ayahCount": 123,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 221,
+    "endPage": 235,
+    "juzList": [
+      11,
+      12
+    ]
   },
   {
     "number": 12,
@@ -129,7 +195,13 @@
     "revelationType": "Meccan",
     "ayahCount": 111,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 235,
+    "endPage": 248,
+    "juzList": [
+      12,
+      13
+    ]
   },
   {
     "number": 13,
@@ -140,7 +212,12 @@
     "revelationType": "Medinan",
     "ayahCount": 43,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 249,
+    "endPage": 255,
+    "juzList": [
+      13
+    ]
   },
   {
     "number": 14,
@@ -151,7 +228,12 @@
     "revelationType": "Meccan",
     "ayahCount": 52,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 255,
+    "endPage": 261,
+    "juzList": [
+      13
+    ]
   },
   {
     "number": 15,
@@ -162,7 +244,12 @@
     "revelationType": "Meccan",
     "ayahCount": 99,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 262,
+    "endPage": 267,
+    "juzList": [
+      14
+    ]
   },
   {
     "number": 16,
@@ -173,7 +260,12 @@
     "revelationType": "Meccan",
     "ayahCount": 128,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 267,
+    "endPage": 281,
+    "juzList": [
+      14
+    ]
   },
   {
     "number": 17,
@@ -184,7 +276,12 @@
     "revelationType": "Meccan",
     "ayahCount": 111,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 282,
+    "endPage": 293,
+    "juzList": [
+      15
+    ]
   },
   {
     "number": 18,
@@ -195,7 +292,13 @@
     "revelationType": "Meccan",
     "ayahCount": 110,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 293,
+    "endPage": 304,
+    "juzList": [
+      15,
+      16
+    ]
   },
   {
     "number": 19,
@@ -206,7 +309,12 @@
     "revelationType": "Meccan",
     "ayahCount": 98,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 305,
+    "endPage": 312,
+    "juzList": [
+      16
+    ]
   },
   {
     "number": 20,
@@ -217,7 +325,12 @@
     "revelationType": "Meccan",
     "ayahCount": 135,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 312,
+    "endPage": 321,
+    "juzList": [
+      16
+    ]
   },
   {
     "number": 21,
@@ -228,7 +341,12 @@
     "revelationType": "Meccan",
     "ayahCount": 112,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 322,
+    "endPage": 331,
+    "juzList": [
+      17
+    ]
   },
   {
     "number": 22,
@@ -239,7 +357,12 @@
     "revelationType": "Medinan",
     "ayahCount": 78,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 332,
+    "endPage": 341,
+    "juzList": [
+      17
+    ]
   },
   {
     "number": 23,
@@ -250,7 +373,12 @@
     "revelationType": "Meccan",
     "ayahCount": 118,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 342,
+    "endPage": 349,
+    "juzList": [
+      18
+    ]
   },
   {
     "number": 24,
@@ -261,7 +389,12 @@
     "revelationType": "Medinan",
     "ayahCount": 64,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 350,
+    "endPage": 359,
+    "juzList": [
+      18
+    ]
   },
   {
     "number": 25,
@@ -272,7 +405,13 @@
     "revelationType": "Meccan",
     "ayahCount": 77,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 359,
+    "endPage": 366,
+    "juzList": [
+      18,
+      19
+    ]
   },
   {
     "number": 26,
@@ -283,7 +422,12 @@
     "revelationType": "Meccan",
     "ayahCount": 227,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 367,
+    "endPage": 376,
+    "juzList": [
+      19
+    ]
   },
   {
     "number": 27,
@@ -294,7 +438,13 @@
     "revelationType": "Meccan",
     "ayahCount": 93,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 377,
+    "endPage": 385,
+    "juzList": [
+      19,
+      20
+    ]
   },
   {
     "number": 28,
@@ -305,7 +455,12 @@
     "revelationType": "Meccan",
     "ayahCount": 88,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 385,
+    "endPage": 396,
+    "juzList": [
+      20
+    ]
   },
   {
     "number": 29,
@@ -316,7 +471,13 @@
     "revelationType": "Meccan",
     "ayahCount": 69,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 396,
+    "endPage": 404,
+    "juzList": [
+      20,
+      21
+    ]
   },
   {
     "number": 30,
@@ -327,7 +488,12 @@
     "revelationType": "Meccan",
     "ayahCount": 60,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 404,
+    "endPage": 410,
+    "juzList": [
+      21
+    ]
   },
   {
     "number": 31,
@@ -338,7 +504,12 @@
     "revelationType": "Meccan",
     "ayahCount": 34,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 411,
+    "endPage": 414,
+    "juzList": [
+      21
+    ]
   },
   {
     "number": 32,
@@ -349,7 +520,12 @@
     "revelationType": "Meccan",
     "ayahCount": 30,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 415,
+    "endPage": 417,
+    "juzList": [
+      21
+    ]
   },
   {
     "number": 33,
@@ -360,7 +536,13 @@
     "revelationType": "Medinan",
     "ayahCount": 73,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 418,
+    "endPage": 427,
+    "juzList": [
+      21,
+      22
+    ]
   },
   {
     "number": 34,
@@ -371,7 +553,12 @@
     "revelationType": "Meccan",
     "ayahCount": 54,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 428,
+    "endPage": 434,
+    "juzList": [
+      22
+    ]
   },
   {
     "number": 35,
@@ -382,7 +569,12 @@
     "revelationType": "Meccan",
     "ayahCount": 45,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 434,
+    "endPage": 440,
+    "juzList": [
+      22
+    ]
   },
   {
     "number": 36,
@@ -393,7 +585,13 @@
     "revelationType": "Meccan",
     "ayahCount": 83,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 2
+    "sheikhTrackCount": 2,
+    "startPage": 440,
+    "endPage": 445,
+    "juzList": [
+      22,
+      23
+    ]
   },
   {
     "number": 37,
@@ -404,7 +602,12 @@
     "revelationType": "Meccan",
     "ayahCount": 182,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 446,
+    "endPage": 452,
+    "juzList": [
+      23
+    ]
   },
   {
     "number": 38,
@@ -415,7 +618,12 @@
     "revelationType": "Meccan",
     "ayahCount": 88,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 453,
+    "endPage": 458,
+    "juzList": [
+      23
+    ]
   },
   {
     "number": 39,
@@ -426,7 +634,13 @@
     "revelationType": "Meccan",
     "ayahCount": 75,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 458,
+    "endPage": 467,
+    "juzList": [
+      23,
+      24
+    ]
   },
   {
     "number": 40,
@@ -437,7 +651,12 @@
     "revelationType": "Meccan",
     "ayahCount": 85,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 467,
+    "endPage": 476,
+    "juzList": [
+      24
+    ]
   },
   {
     "number": 41,
@@ -448,7 +667,13 @@
     "revelationType": "Meccan",
     "ayahCount": 54,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 477,
+    "endPage": 482,
+    "juzList": [
+      24,
+      25
+    ]
   },
   {
     "number": 42,
@@ -459,7 +684,12 @@
     "revelationType": "Meccan",
     "ayahCount": 53,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 483,
+    "endPage": 489,
+    "juzList": [
+      25
+    ]
   },
   {
     "number": 43,
@@ -470,7 +700,12 @@
     "revelationType": "Meccan",
     "ayahCount": 89,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 489,
+    "endPage": 495,
+    "juzList": [
+      25
+    ]
   },
   {
     "number": 44,
@@ -481,7 +716,12 @@
     "revelationType": "Meccan",
     "ayahCount": 59,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 2
+    "sheikhTrackCount": 2,
+    "startPage": 496,
+    "endPage": 498,
+    "juzList": [
+      25
+    ]
   },
   {
     "number": 45,
@@ -492,7 +732,12 @@
     "revelationType": "Meccan",
     "ayahCount": 37,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 499,
+    "endPage": 502,
+    "juzList": [
+      25
+    ]
   },
   {
     "number": 46,
@@ -503,7 +748,12 @@
     "revelationType": "Meccan",
     "ayahCount": 35,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 502,
+    "endPage": 506,
+    "juzList": [
+      26
+    ]
   },
   {
     "number": 47,
@@ -514,7 +764,12 @@
     "revelationType": "Medinan",
     "ayahCount": 38,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 507,
+    "endPage": 510,
+    "juzList": [
+      26
+    ]
   },
   {
     "number": 48,
@@ -525,7 +780,12 @@
     "revelationType": "Medinan",
     "ayahCount": 29,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 511,
+    "endPage": 515,
+    "juzList": [
+      26
+    ]
   },
   {
     "number": 49,
@@ -536,7 +796,12 @@
     "revelationType": "Medinan",
     "ayahCount": 18,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 515,
+    "endPage": 517,
+    "juzList": [
+      26
+    ]
   },
   {
     "number": 50,
@@ -547,7 +812,12 @@
     "revelationType": "Meccan",
     "ayahCount": 45,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 518,
+    "endPage": 520,
+    "juzList": [
+      26
+    ]
   },
   {
     "number": 51,
@@ -558,7 +828,13 @@
     "revelationType": "Meccan",
     "ayahCount": 60,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 520,
+    "endPage": 523,
+    "juzList": [
+      26,
+      27
+    ]
   },
   {
     "number": 52,
@@ -569,7 +845,12 @@
     "revelationType": "Meccan",
     "ayahCount": 49,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 523,
+    "endPage": 525,
+    "juzList": [
+      27
+    ]
   },
   {
     "number": 53,
@@ -580,7 +861,12 @@
     "revelationType": "Meccan",
     "ayahCount": 62,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 526,
+    "endPage": 528,
+    "juzList": [
+      27
+    ]
   },
   {
     "number": 54,
@@ -591,7 +877,12 @@
     "revelationType": "Meccan",
     "ayahCount": 55,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 528,
+    "endPage": 531,
+    "juzList": [
+      27
+    ]
   },
   {
     "number": 55,
@@ -602,7 +893,12 @@
     "revelationType": "Medinan",
     "ayahCount": 78,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 531,
+    "endPage": 534,
+    "juzList": [
+      27
+    ]
   },
   {
     "number": 56,
@@ -613,7 +909,12 @@
     "revelationType": "Meccan",
     "ayahCount": 96,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 534,
+    "endPage": 537,
+    "juzList": [
+      27
+    ]
   },
   {
     "number": 57,
@@ -624,7 +925,12 @@
     "revelationType": "Medinan",
     "ayahCount": 29,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 537,
+    "endPage": 541,
+    "juzList": [
+      27
+    ]
   },
   {
     "number": 58,
@@ -635,7 +941,12 @@
     "revelationType": "Medinan",
     "ayahCount": 22,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 542,
+    "endPage": 545,
+    "juzList": [
+      28
+    ]
   },
   {
     "number": 59,
@@ -646,7 +957,12 @@
     "revelationType": "Medinan",
     "ayahCount": 24,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 545,
+    "endPage": 548,
+    "juzList": [
+      28
+    ]
   },
   {
     "number": 60,
@@ -657,7 +973,12 @@
     "revelationType": "Medinan",
     "ayahCount": 13,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 549,
+    "endPage": 551,
+    "juzList": [
+      28
+    ]
   },
   {
     "number": 61,
@@ -668,7 +989,12 @@
     "revelationType": "Medinan",
     "ayahCount": 14,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 551,
+    "endPage": 552,
+    "juzList": [
+      28
+    ]
   },
   {
     "number": 62,
@@ -679,7 +1005,12 @@
     "revelationType": "Medinan",
     "ayahCount": 11,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 553,
+    "endPage": 554,
+    "juzList": [
+      28
+    ]
   },
   {
     "number": 63,
@@ -690,7 +1021,12 @@
     "revelationType": "Medinan",
     "ayahCount": 11,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 2
+    "sheikhTrackCount": 2,
+    "startPage": 554,
+    "endPage": 555,
+    "juzList": [
+      28
+    ]
   },
   {
     "number": 64,
@@ -701,7 +1037,12 @@
     "revelationType": "Medinan",
     "ayahCount": 18,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 556,
+    "endPage": 557,
+    "juzList": [
+      28
+    ]
   },
   {
     "number": 65,
@@ -712,7 +1053,12 @@
     "revelationType": "Medinan",
     "ayahCount": 12,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 558,
+    "endPage": 559,
+    "juzList": [
+      28
+    ]
   },
   {
     "number": 66,
@@ -723,7 +1069,12 @@
     "revelationType": "Medinan",
     "ayahCount": 12,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 560,
+    "endPage": 561,
+    "juzList": [
+      28
+    ]
   },
   {
     "number": 67,
@@ -734,7 +1085,12 @@
     "revelationType": "Meccan",
     "ayahCount": 30,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 562,
+    "endPage": 564,
+    "juzList": [
+      29
+    ]
   },
   {
     "number": 68,
@@ -745,7 +1101,12 @@
     "revelationType": "Meccan",
     "ayahCount": 52,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 564,
+    "endPage": 566,
+    "juzList": [
+      29
+    ]
   },
   {
     "number": 69,
@@ -756,7 +1117,12 @@
     "revelationType": "Meccan",
     "ayahCount": 52,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 2
+    "sheikhTrackCount": 2,
+    "startPage": 566,
+    "endPage": 568,
+    "juzList": [
+      29
+    ]
   },
   {
     "number": 70,
@@ -767,7 +1133,12 @@
     "revelationType": "Meccan",
     "ayahCount": 44,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 2
+    "sheikhTrackCount": 2,
+    "startPage": 568,
+    "endPage": 570,
+    "juzList": [
+      29
+    ]
   },
   {
     "number": 71,
@@ -778,7 +1149,12 @@
     "revelationType": "Meccan",
     "ayahCount": 28,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 2
+    "sheikhTrackCount": 2,
+    "startPage": 570,
+    "endPage": 571,
+    "juzList": [
+      29
+    ]
   },
   {
     "number": 72,
@@ -789,7 +1165,12 @@
     "revelationType": "Meccan",
     "ayahCount": 28,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 572,
+    "endPage": 573,
+    "juzList": [
+      29
+    ]
   },
   {
     "number": 73,
@@ -800,7 +1181,12 @@
     "revelationType": "Meccan",
     "ayahCount": 20,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 574,
+    "endPage": 575,
+    "juzList": [
+      29
+    ]
   },
   {
     "number": 74,
@@ -811,7 +1197,12 @@
     "revelationType": "Meccan",
     "ayahCount": 56,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 575,
+    "endPage": 577,
+    "juzList": [
+      29
+    ]
   },
   {
     "number": 75,
@@ -822,7 +1213,12 @@
     "revelationType": "Meccan",
     "ayahCount": 40,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 577,
+    "endPage": 578,
+    "juzList": [
+      29
+    ]
   },
   {
     "number": 76,
@@ -833,7 +1229,12 @@
     "revelationType": "Medinan",
     "ayahCount": 31,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 578,
+    "endPage": 580,
+    "juzList": [
+      29
+    ]
   },
   {
     "number": 77,
@@ -844,7 +1245,12 @@
     "revelationType": "Meccan",
     "ayahCount": 50,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 580,
+    "endPage": 581,
+    "juzList": [
+      29
+    ]
   },
   {
     "number": 78,
@@ -855,7 +1261,12 @@
     "revelationType": "Meccan",
     "ayahCount": 40,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 582,
+    "endPage": 583,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 79,
@@ -866,7 +1277,12 @@
     "revelationType": "Meccan",
     "ayahCount": 46,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 583,
+    "endPage": 584,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 80,
@@ -877,7 +1293,12 @@
     "revelationType": "Meccan",
     "ayahCount": 42,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 585,
+    "endPage": 586,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 81,
@@ -888,7 +1309,12 @@
     "revelationType": "Meccan",
     "ayahCount": 29,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 586,
+    "endPage": 586,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 82,
@@ -899,7 +1325,12 @@
     "revelationType": "Meccan",
     "ayahCount": 19,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 587,
+    "endPage": 587,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 83,
@@ -910,7 +1341,12 @@
     "revelationType": "Meccan",
     "ayahCount": 36,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 587,
+    "endPage": 589,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 84,
@@ -921,7 +1357,12 @@
     "revelationType": "Meccan",
     "ayahCount": 25,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 589,
+    "endPage": 590,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 85,
@@ -932,7 +1373,12 @@
     "revelationType": "Meccan",
     "ayahCount": 22,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 590,
+    "endPage": 590,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 86,
@@ -943,7 +1389,12 @@
     "revelationType": "Meccan",
     "ayahCount": 17,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 591,
+    "endPage": 591,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 87,
@@ -954,7 +1405,12 @@
     "revelationType": "Meccan",
     "ayahCount": 19,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 591,
+    "endPage": 592,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 88,
@@ -965,7 +1421,12 @@
     "revelationType": "Meccan",
     "ayahCount": 26,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 592,
+    "endPage": 593,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 89,
@@ -976,7 +1437,12 @@
     "revelationType": "Meccan",
     "ayahCount": 30,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 593,
+    "endPage": 594,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 90,
@@ -987,7 +1453,12 @@
     "revelationType": "Meccan",
     "ayahCount": 20,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 594,
+    "endPage": 595,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 91,
@@ -998,7 +1469,12 @@
     "revelationType": "Meccan",
     "ayahCount": 15,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 595,
+    "endPage": 595,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 92,
@@ -1009,7 +1485,12 @@
     "revelationType": "Meccan",
     "ayahCount": 21,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 595,
+    "endPage": 596,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 93,
@@ -1020,7 +1501,12 @@
     "revelationType": "Meccan",
     "ayahCount": 11,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 2
+    "sheikhTrackCount": 2,
+    "startPage": 596,
+    "endPage": 596,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 94,
@@ -1031,7 +1517,12 @@
     "revelationType": "Meccan",
     "ayahCount": 8,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 596,
+    "endPage": 597,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 95,
@@ -1042,7 +1533,12 @@
     "revelationType": "Meccan",
     "ayahCount": 8,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 597,
+    "endPage": 597,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 96,
@@ -1053,7 +1549,12 @@
     "revelationType": "Meccan",
     "ayahCount": 19,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 597,
+    "endPage": 598,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 97,
@@ -1064,7 +1565,12 @@
     "revelationType": "Meccan",
     "ayahCount": 5,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 598,
+    "endPage": 598,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 98,
@@ -1075,7 +1581,12 @@
     "revelationType": "Medinan",
     "ayahCount": 8,
     "hasSheikhAbdallahAudio": false,
-    "sheikhTrackCount": 0
+    "sheikhTrackCount": 0,
+    "startPage": 598,
+    "endPage": 599,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 99,
@@ -1086,7 +1597,12 @@
     "revelationType": "Medinan",
     "ayahCount": 8,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 599,
+    "endPage": 599,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 100,
@@ -1097,7 +1613,12 @@
     "revelationType": "Meccan",
     "ayahCount": 11,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 599,
+    "endPage": 600,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 101,
@@ -1108,7 +1629,12 @@
     "revelationType": "Meccan",
     "ayahCount": 11,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 600,
+    "endPage": 600,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 102,
@@ -1119,7 +1645,12 @@
     "revelationType": "Meccan",
     "ayahCount": 8,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 600,
+    "endPage": 600,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 103,
@@ -1130,7 +1661,12 @@
     "revelationType": "Meccan",
     "ayahCount": 3,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 601,
+    "endPage": 601,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 104,
@@ -1141,7 +1677,12 @@
     "revelationType": "Meccan",
     "ayahCount": 9,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 601,
+    "endPage": 601,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 105,
@@ -1152,7 +1693,12 @@
     "revelationType": "Meccan",
     "ayahCount": 5,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 601,
+    "endPage": 601,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 106,
@@ -1163,7 +1709,12 @@
     "revelationType": "Meccan",
     "ayahCount": 4,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 602,
+    "endPage": 602,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 107,
@@ -1174,7 +1725,12 @@
     "revelationType": "Meccan",
     "ayahCount": 7,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 602,
+    "endPage": 602,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 108,
@@ -1185,7 +1741,12 @@
     "revelationType": "Meccan",
     "ayahCount": 3,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 602,
+    "endPage": 602,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 109,
@@ -1196,7 +1757,12 @@
     "revelationType": "Meccan",
     "ayahCount": 6,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 2
+    "sheikhTrackCount": 2,
+    "startPage": 603,
+    "endPage": 603,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 110,
@@ -1207,7 +1773,12 @@
     "revelationType": "Medinan",
     "ayahCount": 3,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 603,
+    "endPage": 603,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 111,
@@ -1218,7 +1789,12 @@
     "revelationType": "Meccan",
     "ayahCount": 5,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 603,
+    "endPage": 603,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 112,
@@ -1229,7 +1805,12 @@
     "revelationType": "Meccan",
     "ayahCount": 4,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 604,
+    "endPage": 604,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 113,
@@ -1240,7 +1821,12 @@
     "revelationType": "Meccan",
     "ayahCount": 5,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 604,
+    "endPage": 604,
+    "juzList": [
+      30
+    ]
   },
   {
     "number": 114,
@@ -1251,6 +1837,11 @@
     "revelationType": "Meccan",
     "ayahCount": 6,
     "hasSheikhAbdallahAudio": true,
-    "sheikhTrackCount": 1
+    "sheikhTrackCount": 1,
+    "startPage": 604,
+    "endPage": 604,
+    "juzList": [
+      30
+    ]
   }
 ]
