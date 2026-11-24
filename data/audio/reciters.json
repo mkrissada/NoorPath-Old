@@ -1,0 +1,49 @@
+{
+  "reciters": [
+    {
+      "id": "sheikh-abdallah-humeid",
+      "nameTh": "เชค อับดุลลอฮ์ ฮุมัยด์ อัล-หัฎเราะมีย์",
+      "nameEn": "Sheikh Abdallah Humeid Al-Hadhramiy",
+      "styleTh": "เสียงอ่านรายซูเราะฮ์ (มี 91 จาก 114 ซูเราะฮ์)",
+      "mode": "surah-tracks",
+      "manifestUrl": "./data/audio/sheikh-abdallah-humeid.json",
+      "isPartial": true
+    },
+    {
+      "id": "alafasy",
+      "nameTh": "เชค มิชารี รอชิด อัล-อะฟาซีย์",
+      "nameEn": "Mishary Rashid Alafasy",
+      "styleTh": "มุรัตตัลรายอายะฮ์ (128 kbps)",
+      "mode": "ayah",
+      "baseUrl": "https://everyayah.com/data/Alafasy_128kbps",
+      "isPartial": false
+    },
+    {
+      "id": "husary",
+      "nameTh": "เชค มะหฺมูด เคาะลีล อัล-หุศ็อรีย์",
+      "nameEn": "Mahmoud Khalil Al-Husary",
+      "styleTh": "มุรัตตัลช้าชัด เหมาะสำหรับท่องจำ",
+      "mode": "ayah",
+      "baseUrl": "https://everyayah.com/data/Husary_128kbps",
+      "isPartial": false
+    },
+    {
+      "id": "minshawy",
+      "nameTh": "เชค มุหัมมัด ศิดดีก อัล-มินชาวีย์",
+      "nameEn": "Mohamed Siddiq El-Minshawi",
+      "styleTh": "มุรัตตัลรายอายะฮ์ (128 kbps)",
+      "mode": "ayah",
+      "baseUrl": "https://everyayah.com/data/Minshawy_Murattal_128kbps",
+      "isPartial": false
+    },
+    {
+      "id": "abdulbasit",
+      "nameTh": "เชค อับดุลบาซิฏ อับดุศศอมัด",
+      "nameEn": "Abdul Basit Abdul Samad",
+      "styleTh": "มุรัตตัลรายอายะฮ์ (192 kbps)",
+      "mode": "ayah",
+      "baseUrl": "https://everyayah.com/data/Abdul_Basit_Murattal_192kbps",
+      "isPartial": false
+    }
+  ]
+}
